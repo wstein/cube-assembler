@@ -23,13 +23,13 @@
     "verify:viewer-vendor": "node scripts/verifyViewerVendor.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/ibm-plex-sans": "^5.3.0",
-    "@fontsource/space-grotesk": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
     "@puzlwerk/capture-recovery": "file:vendor/puzlwerk-capture-recovery-0.4.0-12a4e52d.tgz",
     "@puzlwerk/viewer": "file:vendor/puzlwerk-viewer-0.1.0-a3dfe2f0.tgz",
-    "fflate": "^0.8.3",
-    "preact": "^11.2.0"
+    "fflate": "^0.8.4",
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
